@@ -1,0 +1,4 @@
+*.pth
+*.pt
+events.out.tfevents.*
+.ipynb_checkpoints/
